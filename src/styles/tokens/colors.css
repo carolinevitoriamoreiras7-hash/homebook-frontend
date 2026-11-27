@@ -1,0 +1,46 @@
+:root { 
+
+/* Neutros: fundo, superfície e texto */ 
+
+--background: #FFF5EC; /* Cor de fundo principal */ 
+--surface: #FFF1E3; /* fundo de card/painel – uma camada "acima" do background */ 
+--surface-raised: #FFF5EC; /* fundo de modal/dropdown */ 
+--on-surface: #845428; /* texto principal sobre qualquer superfície neutra */ 
+--on-surface-muted: #d99e69; /* texto secundário – mesma família de cor */ 
+--outline: #D3B9A0; /* bordas e divisores */
+ 
+/* Cores de marca (primitivas) */ 
+
+--primary: #C88F8A; /* rosa queimado – ação principal (ex.: "Adicionar à Estante") */ 
+--primary-pressed: #e0aaa5; /* mesma cor, mais clara – estado pressionado/hover */ 
+--on-primary: var(--on-surface);  
+--secondary: #d8dba3; /* verde – ações sociais (ex.: "Seguir") */ 
+--on-secondary: #b4bb3a; /* para açoes como concluidas / verde claro */
+--accent: #C88F8A; /* rosa queimado – destaque (ex.: badge "Recomendado") */ 
+--on-accent: var(--on-surface); 
+--success: #e8eab5; /* verde – sucesso comunicado com uma cor "positiva" */ 
+--on-success: var(--on-surface); 
+--warning: #eed0b4; /* tom suave – atenção/aviso */ 
+--on-warning: var(--on-surface); 
+--danger: #dc7369; /* vermelho suave – erro / ação destrutiva */ 
+--on-danger: var(--on-surface);
+ 
+/* Tokens semânticos */
+ 
+--text-heading: var(--on-surface); 
+--text-body: var(--on-surface); 
+--text-muted: var(--on-surface-muted); 
+--text-inverse: var(--surface-raised); 
+--text-link: var(--primary-pressed); 
+--text-link-hover: var(--primary); 
+--surface-page: var(--background); 
+--surface-card: var(--surface); 
+--surface-sunken: var(--background);
+--border-subtle: var(--outline); 
+--border-default: var(--outline);  
+--accent-primary: var(--primary); 
+--accent-primary-hover: var(--primary-pressed); 
+--accent-secondary: var(--secondary);  
+--focus-ring: var(--primary); 
+}
+ 

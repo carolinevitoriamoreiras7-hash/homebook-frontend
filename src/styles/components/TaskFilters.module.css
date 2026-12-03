@@ -4,7 +4,7 @@
     gap: var(--space-3);
 }
  
-.BuscarWrapper {position:relative};
+.BuscarWrapper {position:relative}
 .buscaIcon{
     position: relative;
     left:14px;

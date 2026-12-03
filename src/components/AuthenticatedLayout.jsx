@@ -1,6 +1,6 @@
 import { Outlet } from 'react-router-dom'
 
-import { SideBar } from './Sidebar'
+import { SideBar } from './SideBar'
 import styles from '../styles/components/AuthenticatedLayout.module.css'
 
 function AuthenticatedLayout() {

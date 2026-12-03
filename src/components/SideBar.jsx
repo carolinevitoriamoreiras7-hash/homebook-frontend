@@ -1,7 +1,7 @@
 import { BarChart3, CheckSquare, Home, LogOut } from 'lucide-react'
 import { Link, NavLink } from 'react-router-dom'
 import { useAuth } from '../context/AuthContext'
-import styles from '../styles/components/Sidebar.module.css'
+import styles from '../styles/components/SideBar.module.css'
 const ITENS = [
     { rota: '/dashboard', rotulo: 'Painel', icon: Home },
     { rota: '/tasks', rotulo: 'Tarefas', icon: CheckSquare },

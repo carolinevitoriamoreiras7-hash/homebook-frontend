@@ -51,7 +51,7 @@ function RegisterForm() {
  
             <form
                 onSubmit={handleSubmit(aoSubmeter)}
-                className={styles.formulario}
+                className={styles.form}
                 noValidate
             >
                 <Input
@@ -84,12 +84,12 @@ function RegisterForm() {
                 />
  
                 <Input
-                    label="Confirmar senha"
+                    label="ConfirmarSenha"
                     id="confirmarSenha"
                     type="password"
                     placeholder="********"
                     autoComplete="new-password"
-                    {...register('confirmar senha')}
+                    {...register('confirmarSenha')}
                     error={errors.confirmarSenha?.message}
                 />
  

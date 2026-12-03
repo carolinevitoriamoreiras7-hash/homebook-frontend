@@ -64,7 +64,7 @@ function RecoverPasswordForm() {
       </p>
       <form
         onSubmit={handleSubmit(aoSubmeter)}
-        className={styles.formulario}
+        className={styles.form}
         noValidate
       >
         <Input

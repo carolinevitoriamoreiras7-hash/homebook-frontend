@@ -56,7 +56,7 @@ function TaskForm({ tarefaEmEdicao, aoSalvar, aoCancelar }) {
   }
  
 return (
-  <form onSubmit={handleSubmit(aoSubmeter)} className={styles.formulario} noValidate>
+  <form onSubmit={handleSubmit(aoSubmeter)} className={styles.form} noValidate>
     <Input
       label="Título"
       id={`${idBase}-titulo`}

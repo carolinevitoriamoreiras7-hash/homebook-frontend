@@ -49,6 +49,7 @@ gap: var(--space-4);
     justify-content: space-between;
     gap: var(--space-4);
 }
+
 .proximasTitle {
     font-family: var(--font-display);
     font-weight: var(--weight-semibold);
@@ -56,6 +57,7 @@ gap: var(--space-4);
     margin: 0;
     color:var(--on-surface-muted);
 }
+
 .verTodas{
     color: var(--primary);
     font-weight: var(--weight-medium);
@@ -77,7 +79,7 @@ gap: var(--space-4);
 }
 
 .proximaItem {
-      display: flex;
+    display: flex;
     align-items: center;
     gap: var(--space-3);
     width: 100%;
@@ -86,7 +88,6 @@ gap: var(--space-4);
     background: var(--surface-raised);
     border-radius: var(--radius-md);
 }
-
 
 .proximaTitle {
 flex: 1;

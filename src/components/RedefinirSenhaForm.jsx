@@ -65,7 +65,7 @@ return (
     <Card className={styles.card}>
         <h1 className={styles.titulo}>Criar nova senha</h1>
         <p className={styles.mensagem}>Escolha uma senha com pelo menos 6 caracteres.</p>
-        <form onSubmit={handleSubmit(aoSubmeter)} className={styles.formulario} noValidate>
+        <form onSubmit={handleSubmit(aoSubmeter)} className={styles.form} noValidate>
             <Input
                 label="Nova senha"
                 id="novaSenha"

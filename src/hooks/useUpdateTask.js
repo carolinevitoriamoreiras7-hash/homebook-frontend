@@ -7,7 +7,7 @@ function useUpdateTask(aoConcluir){
         setEnviando(true)
         setErro(null)
         try {
-            const atualizada = await taskService.update(id, dadosParciais)
+            const atualizada = await taskService.atualizar(id, dadosParciais)
             aoConcluir?.(atualizada)
                 return atualizada
             } catch (e) {

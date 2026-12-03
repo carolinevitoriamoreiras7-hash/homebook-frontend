@@ -1,5 +1,5 @@
 import { Modal } from './Modal'
-import styles from '../styles/components/TermsofuseModal.module.css'
+import styles from '../styles/components/TermsofUseModal.module.css'
 function TermsofUseModal({ open, onClose }) {
     return (
         <Modal open={open} onClose={onClose} title="Termos de Uso">

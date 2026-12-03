@@ -14,6 +14,7 @@ import { About } from '../pages/About'
 import { NotFoundPage } from '../pages/NotFoundPage'
 
 import { RecoverPasswordPage } from '../pages/RecoverPasswordPage'
+import { RedefinirSenhaPage } from '../pages/RedefinirSenhaPage'
 import { TasksPage } from '../pages/TasksPage'
 
 import { RequireAuth } from './guards/RequireAuth'
@@ -28,6 +29,7 @@ const routeConfig = [
             { path: '/about', element: <About/> },
             { path: '*', element: <NotFoundPage/>},
             { path: '/Recover-password', element: <RecoverPasswordPage/>},
+            { path: '/redefinir-senha', element: <RedefinirSenhaPage />},
             { path: '/Register', element: <Register/>}
         ],
     },
